@@ -612,7 +612,7 @@ function apiUrl() {
 
 function apiReady() {
   const url = apiUrl();
-  return url && !url.includes('https://script.google.com/macros/s/AKfycby-G_lpAxxhfRnt_cm80m0PcQrbqI8SHGqEXav5th8R0s9M5zkJcyYc-Yo1pxmT2jGqig/exec');
+  return url && !url.includes('__GAS_API_URL__');
 }
 
 function withQuery(base, query) {
